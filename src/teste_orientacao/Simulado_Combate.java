@@ -91,8 +91,25 @@ public class Simulado_Combate {
 
 	public static void main(String[] args) {
 		Scanner leia = new Scanner(System.in);
-		//incompleto por enquanto// 
-
+		Arma espada = new Arma("Espada longa", 15.00);
+		Arma cajado = new Arma("Cajado Arcano",12.00);
+		personagem.guerreiro G1 = new personagem.guerreiro("Ergon",espada,120.00,5.00);
+		personagem.mago G2 = new personagem.mago("Mestre dos Magos",cajado,90.00,15.00);
+		
+		while(G1.estarVivo() && G2.estarVivo()) {
+			G1.atacar(G2);
+			
+			if(G2.estarVivo()) {
+				G2.atacar(G1);
+			}
+			System.out.printf(" --------------------------- ");
+		}
+        if(G1.estarVivo()) {
+        	System.out.printf("O campeao do embate foi o %s (com %.2f pontos de vida) , que usou a arma %s em seu combate com %s ",G1.getNomeP() , G1.getPontosVida(),G1.getArma() , G2.getNomeP());
+        }
+        else {
+        	System.out.printf("O campeao do embate foi o %s (com %.2f pontos de vida) , que usou a arma %s em seu combate com %s ",G2.getNomeP() , G2.getPontosVida(),G2.getArma() , G1.getNomeP());       
+        	}
 	}
 
 }
