@@ -91,7 +91,7 @@ public class Simulado_Combate {
 
 	public static void main(String[] args) {
 		Scanner leia = new Scanner(System.in);
-		//estudar os dois mains terça // 
+		//incompleto por enquanto// 
 
 	}
 
