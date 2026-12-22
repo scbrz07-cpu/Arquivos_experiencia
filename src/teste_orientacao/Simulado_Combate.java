@@ -91,7 +91,10 @@ public class Simulado_Combate {
 
 	public static void main(String[] args) {
 		Scanner leia = new Scanner(System.in);
+<<<<<<< HEAD
 		
+=======
+>>>>>>> branch 'master' of https://github.com/scbrz07-cpu/Arquivos_experiencia.git
 		Arma espada = new Arma("Espada longa", 15.00);
 		Arma cajado = new Arma("Cajado Arcano",12.00);
 		personagem.guerreiro G1 = new personagem.guerreiro("Ergon",espada,120.00,5.00);
